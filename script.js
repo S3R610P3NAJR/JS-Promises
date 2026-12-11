@@ -30,6 +30,15 @@ async function december10(){
 december10();
 
 
+ async function getUserInfo (){
+   const response = await fetch("https://jsonplaceholder.typicode.com/users/1");
+   const jsonResponse = await response.json();
+   console.log(jsonResponse);
+ };
+
+ getUserInfo();
+
+
 
 
 
